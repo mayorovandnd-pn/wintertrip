@@ -1,0 +1,722 @@
+{
+  "place-04": {
+    "file": "work/location-photos/place-04.webp",
+    "sourceUrl": "https://smolenka.spb.ru/topics/tradicii-v-pochitanii-ksenii-peterburgskoy",
+    "imageUrl": "https://smolenka.spb.ru/uploads/gallery/o-ksenii/tradicii-v-pochitanii-ksenii-peterburgskoy/740e5387.jpg",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "Часовня Ксении Петербургской",
+    "isExact": true
+  },
+  "place-17": {
+    "file": "work/location-photos/place-16.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Петропавловская_крепость_сверху_зимой.jpg",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Петропавловская_крепость_сверху_зимой.jpg?width=1200",
+    "credit": "Зимняя атмосфера · Петропавловская крепость зимой · Wikimedia Commons · CC BY-SA",
+    "kind": "commons",
+    "title": "Ледовые скульптуры в крепости — пока не подтверждены",
+    "isExact": false
+  },
+  "place-01": {
+    "file": "work/location-photos/place-01.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BC%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%BD%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8_%D0%A0%D0%B0%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BB%D0%B8_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_%D0%B7%D0%B8%D0%BC%D0%B0_2024_03.png",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%A1%D0%BC%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%BD%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8_%D0%A0%D0%B0%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BB%D0%B8_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_%D0%B7%D0%B8%D0%BC%D0%B0_2024_03.png/1280px-%D0%A1%D0%BC%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%BD%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8_%D0%A0%D0%B0%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BB%D0%B8_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_%D0%B7%D0%B8%D0%BC%D0%B0_2024_03.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikimedia Commons · CC BY-SA 4.0 · Никонико962",
+    "kind": "commons",
+    "title": "Смольный собор",
+    "isExact": true
+  },
+  "place-07": {
+    "file": "work/location-photos/place-03.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Church_of_the_Savior_on_Spilled_Blood_in_winter.JPG",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/The_Church_of_the_Savior_on_Spilled_Blood_in_winter.JPG/1280px-The_Church_of_the_Savior_on_Spilled_Blood_in_winter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 3.0 es · Vlasne",
+    "kind": "commons",
+    "title": "Анненкирхе и рождественская выставка",
+    "isExact": false
+  },
+  "place-19": {
+    "file": "work/location-photos/place-19.webp",
+    "sourceUrl": "https://zima.sevcableport.ru/",
+    "imageUrl": "https://static.tildacdn.com/tila3730-3464-4564-a139-626133326330/bridge-rink.jpg",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "Горка у моря в Севкабеле",
+    "isExact": true
+  },
+  "place-20": {
+    "file": "work/location-photos/place-22.webp",
+    "sourceUrl": "https://spb.aif.ru/city/event/ot-koron-do-zvezdopadov-fotogid-po-novogodnim-ognyam-sankt-peterburga",
+    "imageUrl": "https://aif-s3.aif.ru/images/048/910/f39e7026963696baa4691bc6412765f2.webp",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Новая Голландия",
+    "isExact": false
+  },
+  "place-22": {
+    "file": "work/location-photos/place-22.webp",
+    "sourceUrl": "https://spb.aif.ru/city/event/ot-koron-do-zvezdopadov-fotogid-po-novogodnim-ognyam-sankt-peterburga",
+    "imageUrl": "https://aif-s3.aif.ru/images/048/910/f39e7026963696baa4691bc6412765f2.webp",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "Новогодняя прогулка «Петербург зажигает огни»",
+    "isExact": true
+  },
+  "place-26": {
+    "file": "work/location-photos/place-26.webp",
+    "sourceUrl": "https://pulkovo.termoland.ru/tickets/",
+    "imageUrl": "https://pulkovo.termoland.ru/upload/uf/a44/ysinzex6rzyk8jqh7z85v7g3109ttfzs/1200_630-1.jpg",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "«Термоленд Пулковский»",
+    "isExact": true
+  },
+  "place-25": {
+    "file": "work/location-photos/place-25.webp",
+    "sourceUrl": "https://greenflowlakhtapark.ru/page41870212.html",
+    "imageUrl": "https://static.tildacdn.com/tild6131-6134-4537-a461-636130316233/Frame_33938.png",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "Green Flow Lakhta Park",
+    "isExact": true
+  },
+  "place-24": {
+    "file": "work/location-photos/place-22.webp",
+    "sourceUrl": "https://spb.aif.ru/city/event/ot-koron-do-zvezdopadov-fotogid-po-novogodnim-ognyam-sankt-peterburga",
+    "imageUrl": "https://aif-s3.aif.ru/images/048/910/f39e7026963696baa4691bc6412765f2.webp",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Рождественская ярмарка на Манежной",
+    "isExact": false
+  },
+  "place-28": {
+    "file": "work/location-photos/place-28.webp",
+    "sourceUrl": "https://www.ohtapark.ru/services/servisy-kurorta/lesnoy-katok/",
+    "imageUrl": "https://www.ohtapark.ru/local/templates/ohta_new_main/images/og_winter.jpg",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "Охта Парк",
+    "isExact": true
+  },
+  "place-31": {
+    "file": "work/location-photos/place-31.webp",
+    "sourceUrl": "https://tvoyapolka.ru/spb2/",
+    "imageUrl": "https://storage.yandexcloud.net/tvoyapolka-site-prod-public-2026/media/fF71v6WrgVTHQsDXWiwCJzahokntPvW9TH0NSFkP.jpg",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "«Твоя полка»",
+    "isExact": true
+  },
+  "place-32": {
+    "file": "work/location-photos/place-32.webp",
+    "sourceUrl": "https://seno.spb.ru/residents/locali",
+    "imageUrl": "https://static.tildacdn.com/tild3663-3433-4432-b837-393663613433/lcrD6RoKaR0.jpg",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "LOCALI",
+    "isExact": true
+  },
+  "place-35": {
+    "file": "work/location-photos/place-40.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg/1280px-Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 3.0 · Alexxx1979",
+    "kind": "commons",
+    "title": "«Время перемен»",
+    "isExact": false
+  },
+  "place-49": {
+    "file": "work/location-photos/place-40.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg/1280px-Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 3.0 · Alexxx1979",
+    "kind": "commons",
+    "title": "«Галерея» — запасной вариант",
+    "isExact": false
+  },
+  "place-45": {
+    "file": "work/location-photos/place-45.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg/1280px-%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikimedia Commons · CC BY-SA 4.0 · Txllxt TxllxT",
+    "kind": "commons",
+    "title": "«Пассаж»",
+    "isExact": true
+  },
+  "place-46": {
+    "file": "work/location-photos/place-45.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg/1280px-%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 4.0 · Txllxt TxllxT",
+    "kind": "commons",
+    "title": "ДЛТ",
+    "isExact": false
+  },
+  "place-48": {
+    "file": "work/location-photos/place-45.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg/1280px-%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 4.0 · Txllxt TxllxT",
+    "kind": "commons",
+    "title": "Au Pont Rouge — «У Красного моста»",
+    "isExact": false
+  },
+  "place-53": {
+    "file": "work/location-photos/place-53.webp",
+    "sourceUrl": "https://ramenshifu.ru/",
+    "imageUrl": "https://static.tildacdn.com/tild6563-6562-4133-b133-363938616233/Frame_2319.png",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "Ramen Shifu — «Рамен Шифу»",
+    "isExact": true
+  },
+  "place-52": {
+    "file": "work/location-photos/place-51.webp",
+    "sourceUrl": "https://gorod812-cafe.ru/nevsky",
+    "imageUrl": "https://static.tildacdn.com/tild6134-3738-4633-a432-313535393835/027_1.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "The Бык",
+    "isExact": false
+  },
+  "place-51": {
+    "file": "work/location-photos/place-51.webp",
+    "sourceUrl": "https://gorod812-cafe.ru/nevsky",
+    "imageUrl": "https://static.tildacdn.com/tild6134-3738-4633-a432-313535393835/027_1.jpg",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "«Город 812»",
+    "isExact": true
+  },
+  "place-60": {
+    "file": "work/location-photos/place-60.webp",
+    "sourceUrl": "https://pirogov-dvorik.ru/contacts/pirogovyy-dvorik-m-nevskiy-prospekt/",
+    "imageUrl": "https://pirogov-dvorik.ru/app/img/og_image.jpg",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "«Пироговый дворик»",
+    "isExact": true
+  },
+  "place-57": {
+    "file": "work/location-photos/place-53.webp",
+    "sourceUrl": "https://ramenshifu.ru/",
+    "imageUrl": "https://static.tildacdn.com/tild6563-6562-4133-b133-363938616233/Frame_2319.png",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "«Теремок»",
+    "isExact": false
+  },
+  "place-65": {
+    "file": "work/location-photos/place-65.webp",
+    "sourceUrl": "https://www.restoclub.ru/spb/place/znakomtes-dzho",
+    "imageUrl": "https://img.restoclub.ru/uploads/place/3/7/e/1/37e14af50bfcc4e94ff014091e0acc94_w1200_h630.webp",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "«Знакомьтесь, Джо!»",
+    "isExact": true
+  },
+  "place-64": {
+    "file": "work/location-photos/place-64.webp",
+    "sourceUrl": "https://www.restoclub.ru/spb/place/kofe-na-kuhne",
+    "imageUrl": "https://img.restoclub.ru/uploads/place/8/7/4/f/874f2bdd19c822f6c217548a6d9b8bdd_w1200_h630.webp",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "«Кофе на кухне»",
+    "isExact": true
+  },
+  "place-68": {
+    "file": "work/location-photos/place-66.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_Time_(6641734289).jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Coffee_Time_%286641734289%29.jpg/1280px-Coffee_Time_%286641734289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · CC BY-SA 2.0 · Andy One",
+    "kind": "commons",
+    "title": "«Буше» на Малой Морской",
+    "isExact": false
+  },
+  "place-67": {
+    "file": "work/location-photos/place-66.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_Time_(6641734289).jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Coffee_Time_%286641734289%29.jpg/1280px-Coffee_Time_%286641734289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · CC BY-SA 2.0 · Andy One",
+    "kind": "commons",
+    "title": "Mer Kaffe",
+    "isExact": false
+  },
+  "place-70": {
+    "file": "work/location-photos/place-64.webp",
+    "sourceUrl": "https://www.restoclub.ru/spb/place/kofe-na-kuhne",
+    "imageUrl": "https://img.restoclub.ru/uploads/place/8/7/4/f/874f2bdd19c822f6c217548a6d9b8bdd_w1200_h630.webp",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "«Бурлящий котёл»",
+    "isExact": false
+  },
+  "place-75": {
+    "file": "work/location-photos/place-75.webp",
+    "sourceUrl": "https://zima.sevcableport.ru/",
+    "imageUrl": "https://static.tildacdn.com/tila3730-3464-4564-a139-626133326330/bridge-rink.jpg",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "«Каток у моря» в Севкабеле",
+    "isExact": true
+  },
+  "place-74": {
+    "file": "work/location-photos/place-74.webp",
+    "sourceUrl": "https://flagshtock.ru/katok",
+    "imageUrl": "https://static.tildacdn.com/tild3464-6664-4562-b366-333536303763/030.jpg",
+    "credit": "Официальная страница места",
+    "kind": "official",
+    "title": "«Флагшток» — первый кандидат для совместной пробы",
+    "isExact": true
+  },
+  "place-77": {
+    "file": "work/location-photos/place-75.webp",
+    "sourceUrl": "https://zima.sevcableport.ru/",
+    "imageUrl": "https://static.tildacdn.com/tila3730-3464-4564-a139-626133326330/bridge-rink.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Каток в Новой Голландии",
+    "isExact": false
+  },
+  "place-03": {
+    "file": "work/location-photos/place-03.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Church_of_the_Savior_on_Spilled_Blood_in_winter.JPG",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/The_Church_of_the_Savior_on_Spilled_Blood_in_winter.JPG/1280px-The_Church_of_the_Savior_on_Spilled_Blood_in_winter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikimedia Commons · CC BY-SA 3.0 es · Vlasne",
+    "kind": "commons",
+    "title": "Спас на Крови",
+    "isExact": true
+  },
+  "place-06": {
+    "file": "work/location-photos/place-06.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blagoveshchensky_Bridge_(winter_and_ice)_and_Saint_Isaac%27s_Cathedral.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Blagoveshchensky_Bridge_%28winter_and_ice%29_and_Saint_Isaac%27s_Cathedral.jpg/1280px-Blagoveshchensky_Bridge_%28winter_and_ice%29_and_Saint_Isaac%27s_Cathedral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikimedia Commons · Public domain · English:  Andrew Krizhanovsky\nРусский:  Андрей Крижановский",
+    "kind": "commons",
+    "title": "Исаакиевский собор",
+    "isExact": true
+  },
+  "place-05": {
+    "file": "work/location-photos/place-05.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_sunrise_on_Nevsky_Prospekt_03.JPG",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Winter_sunrise_on_Nevsky_Prospekt_03.JPG/1280px-Winter_sunrise_on_Nevsky_Prospekt_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikimedia Commons · CC BY-SA 4.0 · Andrey Korzun",
+    "kind": "commons",
+    "title": "Казанский собор",
+    "isExact": true
+  },
+  "place-02": {
+    "file": "work/location-photos/place-01.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BC%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%BD%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8_%D0%A0%D0%B0%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BB%D0%B8_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_%D0%B7%D0%B8%D0%BC%D0%B0_2024_03.png",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%A1%D0%BC%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%BD%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8_%D0%A0%D0%B0%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BB%D0%B8_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_%D0%B7%D0%B8%D0%BC%D0%B0_2024_03.png/1280px-%D0%A1%D0%BC%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%BD%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8_%D0%A0%D0%B0%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BB%D0%B8_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_%D0%B7%D0%B8%D0%BC%D0%B0_2024_03.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 4.0 · Никонико962",
+    "kind": "commons",
+    "title": "Успенский храм подворья Оптиной пустыни",
+    "isExact": false
+  },
+  "place-09": {
+    "file": "work/location-photos/place-17.webp",
+    "sourceUrl": "https://visit-petersburg.ru/event/festival-ledovykh-skulptur-kronshlyed-2026/",
+    "imageUrl": "https://visit-petersburg.ru/SPB_OCTOBER_v2.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Выставка Айвазовского",
+    "isExact": false
+  },
+  "place-11": {
+    "file": "work/location-photos/place-17.webp",
+    "sourceUrl": "https://visit-petersburg.ru/event/festival-ledovykh-skulptur-kronshlyed-2026/",
+    "imageUrl": "https://visit-petersburg.ru/SPB_OCTOBER_v2.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Кунсткамера",
+    "isExact": false
+  },
+  "place-10": {
+    "file": "work/location-photos/place-08.webp",
+    "sourceUrl": "https://www.wayfarerfootprints.com/post/four-days-in-saint-petersburg",
+    "imageUrl": "https://static.wixstatic.com/media/e02a0b_5f0a80f8ce57430684358719e90be6f9~mv2.jpg/v1/fill/w_980,h_735,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e02a0b_5f0a80f8ce57430684358719e90be6f9~mv2.jpg",
+    "credit": "Зимняя атмосфера · Зимний дворец зимой · Wayfarer Footprints",
+    "kind": "web",
+    "title": "Юсуповский дворец",
+    "isExact": false
+  },
+  "place-12": {
+    "file": "work/location-photos/place-17.webp",
+    "sourceUrl": "https://visit-petersburg.ru/event/festival-ledovykh-skulptur-kronshlyed-2026/",
+    "imageUrl": "https://visit-petersburg.ru/SPB_OCTOBER_v2.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Музей обороны и блокады Ленинграда",
+    "isExact": false
+  },
+  "place-08": {
+    "file": "work/location-photos/place-08.webp",
+    "sourceUrl": "https://www.wayfarerfootprints.com/post/four-days-in-saint-petersburg",
+    "imageUrl": "https://static.wixstatic.com/media/e02a0b_5f0a80f8ce57430684358719e90be6f9~mv2.jpg/v1/fill/w_980,h_735,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e02a0b_5f0a80f8ce57430684358719e90be6f9~mv2.jpg",
+    "credit": "Зимний дворец зимой · Wayfarer Footprints",
+    "kind": "web",
+    "title": "Эрмитаж",
+    "isExact": true
+  },
+  "place-14": {
+    "file": "work/location-photos/place-08.webp",
+    "sourceUrl": "https://www.wayfarerfootprints.com/post/four-days-in-saint-petersburg",
+    "imageUrl": "https://static.wixstatic.com/media/e02a0b_5f0a80f8ce57430684358719e90be6f9~mv2.jpg/v1/fill/w_980,h_735,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e02a0b_5f0a80f8ce57430684358719e90be6f9~mv2.jpg",
+    "credit": "Зимняя атмосфера · Зимний дворец зимой · Wayfarer Footprints",
+    "kind": "web",
+    "title": "Театр 30 декабря",
+    "isExact": false
+  },
+  "place-15": {
+    "file": "work/location-photos/place-08.webp",
+    "sourceUrl": "https://www.wayfarerfootprints.com/post/four-days-in-saint-petersburg",
+    "imageUrl": "https://static.wixstatic.com/media/e02a0b_5f0a80f8ce57430684358719e90be6f9~mv2.jpg/v1/fill/w_980,h_735,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e02a0b_5f0a80f8ce57430684358719e90be6f9~mv2.jpg",
+    "credit": "Зимняя атмосфера · Зимний дворец зимой · Wayfarer Footprints",
+    "kind": "web",
+    "title": "«Щелкунчик» в кино 31 декабря — возможный вариант",
+    "isExact": false
+  },
+  "place-13": {
+    "file": "work/location-photos/place-17.webp",
+    "sourceUrl": "https://visit-petersburg.ru/event/festival-ledovykh-skulptur-kronshlyed-2026/",
+    "imageUrl": "https://visit-petersburg.ru/SPB_OCTOBER_v2.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Музей специй — запасной вариант",
+    "isExact": false
+  },
+  "place-40": {
+    "file": "work/location-photos/place-40.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg/1280px-Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikimedia Commons · CC BY-SA 3.0 · Alexxx1979",
+    "kind": "commons",
+    "title": "Магазин купцов Елисеевых",
+    "isExact": true
+  },
+  "place-58": {
+    "file": "work/location-photos/place-58.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christmas_Eve_(Badnik)_Dinner_Table_Macedonian.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Christmas_Eve_%28Badnik%29_Dinner_Table_Macedonian.jpg/1280px-Christmas_Eve_%28Badnik%29_Dinner_Table_Macedonian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · Public domain · Crnorizec",
+    "kind": "commons",
+    "title": "Marketplace",
+    "isExact": false
+  },
+  "place-59": {
+    "file": "work/location-photos/place-59.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christmas_Eve_(Badnik)_Dinner_Table_Macedonian.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Christmas_Eve_%28Badnik%29_Dinner_Table_Macedonian.jpg/1280px-Christmas_Eve_%28Badnik%29_Dinner_Table_Macedonian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · Public domain · Crnorizec",
+    "kind": "commons",
+    "title": "«Щелкунчик» — бистро",
+    "isExact": false
+  },
+  "place-61": {
+    "file": "work/location-photos/place-61.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christmas_Eve_(Badnik)_Dinner_Table_Macedonian.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Christmas_Eve_%28Badnik%29_Dinner_Table_Macedonian.jpg/1280px-Christmas_Eve_%28Badnik%29_Dinner_Table_Macedonian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · Public domain · Crnorizec",
+    "kind": "commons",
+    "title": "VOKZAL 1853",
+    "isExact": false
+  },
+  "place-62": {
+    "file": "work/location-photos/place-62.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christmas_Eve_(Badnik)_Dinner_Table_Macedonian.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Christmas_Eve_%28Badnik%29_Dinner_Table_Macedonian.jpg/1280px-Christmas_Eve_%28Badnik%29_Dinner_Table_Macedonian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · Public domain · Crnorizec",
+    "kind": "commons",
+    "title": "Tangiers Lounge Vokzal — «Особняк Мистера Т.»",
+    "isExact": false
+  },
+  "place-69": {
+    "file": "work/location-photos/place-69.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_Time_(6641734289).jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Coffee_Time_%286641734289%29.jpg/1280px-Coffee_Time_%286641734289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · CC BY-SA 2.0 · Andy One",
+    "kind": "commons",
+    "title": "«Косой переулок» — кафе",
+    "isExact": false
+  },
+  "place-66": {
+    "file": "work/location-photos/place-66.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_Time_(6641734289).jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Coffee_Time_%286641734289%29.jpg/1280px-Coffee_Time_%286641734289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · CC BY-SA 2.0 · Andy One",
+    "kind": "commons",
+    "title": "«Больше кофе!» в гроте",
+    "isExact": false
+  },
+  "place-71": {
+    "file": "work/location-photos/place-71.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_Time_(6641734289).jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Coffee_Time_%286641734289%29.jpg/1280px-Coffee_Time_%286641734289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · CC BY-SA 2.0 · Andy One",
+    "kind": "commons",
+    "title": "«ЛюдиЛюбят»",
+    "isExact": false
+  },
+  "place-72": {
+    "file": "work/location-photos/place-72.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_Time_(6641734289).jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Coffee_Time_%286641734289%29.jpg/1280px-Coffee_Time_%286641734289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · CC BY-SA 2.0 · Andy One",
+    "kind": "commons",
+    "title": "Какаочная «Чао Какао» — обязательное дополнение",
+    "isExact": false
+  },
+  "place-63": {
+    "file": "work/location-photos/place-63.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christmas_Eve_(Badnik)_Dinner_Table_Macedonian.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Christmas_Eve_%28Badnik%29_Dinner_Table_Macedonian.jpg/1280px-Christmas_Eve_%28Badnik%29_Dinner_Table_Macedonian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · Public domain · Crnorizec",
+    "kind": "commons",
+    "title": "Новогодний ужин в апартаментах",
+    "isExact": false
+  },
+  "place-73": {
+    "file": "work/location-photos/place-73.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_Time_(6641734289).jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Coffee_Time_%286641734289%29.jpg/1280px-Coffee_Time_%286641734289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · CC BY-SA 2.0 · Andy One",
+    "kind": "commons",
+    "title": "«Север-Метрополь»",
+    "isExact": false
+  },
+  "place-16": {
+    "file": "work/location-photos/place-16.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Петропавловская_крепость_сверху_зимой.jpg",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Петропавловская_крепость_сверху_зимой.jpg?width=1200",
+    "credit": "Петропавловская крепость зимой · Wikimedia Commons · CC BY-SA",
+    "kind": "commons",
+    "title": "Петропавловская крепость",
+    "isExact": true
+  },
+  "place-18": {
+    "file": "work/location-photos/place-19.webp",
+    "sourceUrl": "https://zima.sevcableport.ru/",
+    "imageUrl": "https://static.tildacdn.com/tila3730-3464-4564-a139-626133326330/bridge-rink.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Севкабель Порт",
+    "isExact": false
+  },
+  "place-21": {
+    "file": "work/location-photos/place-19.webp",
+    "sourceUrl": "https://zima.sevcableport.ru/",
+    "imageUrl": "https://static.tildacdn.com/tila3730-3464-4564-a139-626133326330/bridge-rink.jpg",
+    "credit": "Зимняя атмосфера · Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Елагин остров",
+    "isExact": false
+  },
+  "place-23": {
+    "file": "work/location-photos/place-22.webp",
+    "sourceUrl": "https://spb.aif.ru/city/event/ot-koron-do-zvezdopadov-fotogid-po-novogodnim-ognyam-sankt-peterburga",
+    "imageUrl": "https://aif-s3.aif.ru/images/048/910/f39e7026963696baa4691bc6412765f2.webp",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Точки праздничной прогулки",
+    "isExact": false
+  },
+  "place-27": {
+    "file": "work/location-photos/place-26.webp",
+    "sourceUrl": "https://pulkovo.termoland.ru/tickets/",
+    "imageUrl": "https://pulkovo.termoland.ru/upload/uf/a44/ysinzex6rzyk8jqh7z85v7g3109ttfzs/1200_630-1.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Аквапарк «Питерлэнд»",
+    "isExact": false
+  },
+  "place-29": {
+    "file": "work/location-photos/place-40.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg/1280px-Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 3.0 · Alexxx1979",
+    "kind": "commons",
+    "title": "Дом книги в Доме Зингера",
+    "isExact": false
+  },
+  "place-30": {
+    "file": "work/location-photos/place-45.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg/1280px-%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 4.0 · Txllxt TxllxT",
+    "kind": "commons",
+    "title": "«Подписные издания»",
+    "isExact": false
+  },
+  "place-33": {
+    "file": "work/location-photos/place-40.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg/1280px-Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 3.0 · Alexxx1979",
+    "kind": "commons",
+    "title": "«Чудесное рядом»",
+    "isExact": false
+  },
+  "place-34": {
+    "file": "work/location-photos/place-45.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg/1280px-%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 4.0 · Txllxt TxllxT",
+    "kind": "commons",
+    "title": "«Уста к устам»",
+    "isExact": false
+  },
+  "place-36": {
+    "file": "work/location-photos/place-31.webp",
+    "sourceUrl": "https://tvoyapolka.ru/spb2/",
+    "imageUrl": "https://storage.yandexcloud.net/tvoyapolka-site-prod-public-2026/media/fF71v6WrgVTHQsDXWiwCJzahokntPvW9TH0NSFkP.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Универмаг локальных брендов в Севкабеле",
+    "isExact": false
+  },
+  "place-37": {
+    "file": "work/location-photos/place-40.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg/1280px-Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 3.0 · Alexxx1979",
+    "kind": "commons",
+    "title": "«Малиновый мерч»",
+    "isExact": false
+  },
+  "place-38": {
+    "file": "work/location-photos/place-45.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg/1280px-%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 4.0 · Txllxt TxllxT",
+    "kind": "commons",
+    "title": "«Все свободны»",
+    "isExact": false
+  },
+  "place-39": {
+    "file": "work/location-photos/place-32.webp",
+    "sourceUrl": "https://seno.spb.ru/residents/locali",
+    "imageUrl": "https://static.tildacdn.com/tild3663-3433-4432-b837-393663613433/lcrD6RoKaR0.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Букинистический магазин «Книги. Антиквариат»",
+    "isExact": false
+  },
+  "place-41": {
+    "file": "work/location-photos/place-40.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg/1280px-Saint_Petersburg_Ostrovsky_Square_Eliseyev_Emporium_IMG_5670_1280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 3.0 · Alexxx1979",
+    "kind": "commons",
+    "title": "«Императорский фарфор»",
+    "isExact": false
+  },
+  "place-42": {
+    "file": "work/location-photos/place-45.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg/1280px-%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_St_Petersburg_-_%D0%9D%D0%B5%CC%81%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%CC%81%D0%BA%D1%82_-_Nevsky_Prospect_48_-_%D0%9F%D0%B0%D1%81%D1%81%D0%B0%CC%81%D0%B6_-_Pass%C3%A1zh_1848_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Зимняя атмосфера · Wikimedia Commons · CC BY-SA 4.0 · Txllxt TxllxT",
+    "kind": "commons",
+    "title": "Шоколадная фабрика «Счастье»",
+    "isExact": false
+  },
+  "place-43": {
+    "file": "work/location-photos/place-32.webp",
+    "sourceUrl": "https://seno.spb.ru/residents/locali",
+    "imageUrl": "https://static.tildacdn.com/tild3663-3433-4432-b837-393663613433/lcrD6RoKaR0.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Лавка специй",
+    "isExact": false
+  },
+  "place-44": {
+    "file": "work/location-photos/place-31.webp",
+    "sourceUrl": "https://tvoyapolka.ru/spb2/",
+    "imageUrl": "https://storage.yandexcloud.net/tvoyapolka-site-prod-public-2026/media/fF71v6WrgVTHQsDXWiwCJzahokntPvW9TH0NSFkP.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "«Косой переулок» — магазинная часть",
+    "isExact": false
+  },
+  "place-47": {
+    "file": "work/location-photos/place-32.webp",
+    "sourceUrl": "https://seno.spb.ru/residents/locali",
+    "imageUrl": "https://static.tildacdn.com/tild3663-3433-4432-b837-393663613433/lcrD6RoKaR0.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Большой Гостиный двор",
+    "isExact": false
+  },
+  "place-50": {
+    "file": "work/location-photos/place-53.webp",
+    "sourceUrl": "https://ramenshifu.ru/",
+    "imageUrl": "https://static.tildacdn.com/tild6563-6562-4133-b133-363938616233/Frame_2319.png",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "«Монастырские пышки» — обязательно вместе с Успенским храмом",
+    "isExact": false
+  },
+  "place-54": {
+    "file": "work/location-photos/place-53.webp",
+    "sourceUrl": "https://ramenshifu.ru/",
+    "imageUrl": "https://static.tildacdn.com/tild6563-6562-4133-b133-363938616233/Frame_2319.png",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Asiatiq",
+    "isExact": false
+  },
+  "place-55": {
+    "file": "work/location-photos/place-60.webp",
+    "sourceUrl": "https://pirogov-dvorik.ru/contacts/pirogovyy-dvorik-m-nevskiy-prospekt/",
+    "imageUrl": "https://pirogov-dvorik.ru/app/img/og_image.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Mama Roma",
+    "isExact": false
+  },
+  "place-56": {
+    "file": "work/location-photos/place-58.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christmas_Eve_(Badnik)_Dinner_Table_Macedonian.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Christmas_Eve_%28Badnik%29_Dinner_Table_Macedonian.jpg/1280px-Christmas_Eve_%28Badnik%29_Dinner_Table_Macedonian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Атмосфера зимнего Петербурга · Wikimedia Commons · Public domain · Crnorizec",
+    "kind": "commons",
+    "title": "«Дед Хо»",
+    "isExact": false
+  },
+  "place-76": {
+    "file": "work/location-photos/place-75.webp",
+    "sourceUrl": "https://zima.sevcableport.ru/",
+    "imageUrl": "https://static.tildacdn.com/tila3730-3464-4564-a139-626133326330/bridge-rink.jpg",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Большой каток Елагина острова",
+    "isExact": false
+  },
+  "place-78": {
+    "file": "work/location-photos/place-19.webp",
+    "sourceUrl": "https://zima.sevcableport.ru/",
+    "imageUrl": "https://static.tildacdn.com/tila3730-3464-4564-a139-626133326330/bridge-rink.jpg",
+    "credit": "Зимняя атмосфера · Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Что удобно собирать вместе",
+    "isExact": false
+  },
+  "place-79": {
+    "file": "work/location-photos/place-22.webp",
+    "sourceUrl": "https://spb.aif.ru/city/event/ot-koron-do-zvezdopadov-fotogid-po-novogodnim-ognyam-sankt-peterburga",
+    "imageUrl": "https://aif-s3.aif.ru/images/048/910/f39e7026963696baa4691bc6412765f2.webp",
+    "credit": "Зимняя атмосфера · Официальная страница места",
+    "kind": "official",
+    "title": "Что важно именно в ваши даты",
+    "isExact": false
+  },
+  "place-80": {
+    "file": "work/location-photos/place-16.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Петропавловская_крепость_сверху_зимой.jpg",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Петропавловская_крепость_сверху_зимой.jpg?width=1200",
+    "credit": "Зимняя атмосфера · Петропавловская крепость зимой · Wikimedia Commons · CC BY-SA",
+    "kind": "commons",
+    "title": "Что пока остаётся открытым",
+    "isExact": false
+  }
+}
